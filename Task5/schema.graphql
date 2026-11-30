@@ -1,0 +1,36 @@
+# GraphQL-схема сервиса client-info.
+# Заменяет три REST-ресурса: /clients/{id}, /clients/{id}/documents, /clients/{id}/relatives.
+
+type Query {
+  "Клиент по ID. Аналог GET /clients/{id}; документы и родственники запрашиваются полями клиента."
+  client(id: ID!): Client
+
+  "Документы клиента. Аналог GET /clients/{id}/documents."
+  clientDocuments(clientId: ID!): [Document!]!
+
+  "Родственники клиента. Аналог GET /clients/{id}/relatives."
+  clientRelatives(clientId: ID!): [Relative!]!
+}
+
+type Client {
+  id: ID!
+  name: String
+  age: Int
+  documents: [Document!]!
+  relatives: [Relative!]!
+}
+
+type Document {
+  id: ID!
+  type: String
+  number: String
+  issueDate: String
+  expiryDate: String
+}
+
+type Relative {
+  id: ID!
+  relationType: String
+  name: String
+  age: Int
+}
