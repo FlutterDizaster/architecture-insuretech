@@ -1,0 +1,10 @@
+# values для kube-prometheus-stack: нужен только Prometheus с оператором
+alertmanager:
+  enabled: false
+grafana:
+  enabled: false
+prometheus:
+  prometheusSpec:
+    # собирать все ServiceMonitor в кластере, а не только с лейблом релиза
+    serviceMonitorSelectorNilUsesHelmValues: false
+    scrapeInterval: 15s

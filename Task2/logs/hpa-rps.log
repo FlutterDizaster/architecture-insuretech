@@ -1,0 +1,95 @@
+--- 08:12:51
+scaletestapp   Deployment/scaletestapp   22m/10   1     10    1     30s
+--- 08:13:06
+scaletestapp   Deployment/scaletestapp   22m/10   1     10    1     45s
+--- 08:13:21
+scaletestapp   Deployment/scaletestapp   622m/10   1     10    1     60s
+--- 08:13:36
+scaletestapp   Deployment/scaletestapp   4155m/10   1     10    1     75s
+--- 08:13:51
+scaletestapp   Deployment/scaletestapp   11199m/10   1     10    1     90s
+--- 08:14:06
+scaletestapp   Deployment/scaletestapp   21088m/10   1     10    2     106s
+--- 08:14:22
+scaletestapp   Deployment/scaletestapp   17499m/10   1     10    2     2m1s
+--- 08:14:37
+scaletestapp   Deployment/scaletestapp   21048m/10   1     10    4     2m16s
+--- 08:14:52
+scaletestapp   Deployment/scaletestapp   12627m/10   1     10    4     2m31s
+--- 08:15:07
+scaletestapp   Deployment/scaletestapp   12442m/10   1     10    6     2m46s
+--- 08:15:22
+scaletestapp   Deployment/scaletestapp   8366m/10   1     10    6     3m1s
+--- 08:15:37
+scaletestapp   Deployment/scaletestapp   8063m/10   1     10    6     3m16s
+--- 08:15:52
+scaletestapp   Deployment/scaletestapp   8210m/10   1     10    6     3m31s
+--- 08:16:07
+scaletestapp   Deployment/scaletestapp   8314m/10   1     10    6     3m46s
+--- 08:16:22
+scaletestapp   Deployment/scaletestapp   8299m/10   1     10    6     4m1s
+--- 08:16:37
+scaletestapp   Deployment/scaletestapp   8288m/10   1     10    6     4m16s
+--- 08:16:52
+scaletestapp   Deployment/scaletestapp   8166m/10   1     10    6     4m31s
+--- 08:17:08
+scaletestapp   Deployment/scaletestapp   8177m/10   1     10    6     4m47s
+--- 08:17:23
+scaletestapp   Deployment/scaletestapp   8192m/10   1     10    6     5m2s
+--- 08:17:38
+scaletestapp   Deployment/scaletestapp   8436m/10   1     10    6     5m17s
+--- 08:17:53
+scaletestapp   Deployment/scaletestapp   8265m/10   1     10    6     5m32s
+--- 08:18:08
+scaletestapp   Deployment/scaletestapp   8129m/10   1     10    6     5m47s
+--- 08:18:23
+scaletestapp   Deployment/scaletestapp   8158m/10   1     10    6     6m2s
+--- 08:18:38
+scaletestapp   Deployment/scaletestapp   8307m/10   1     10    6     6m17s
+--- 08:18:53
+scaletestapp   Deployment/scaletestapp   8477m/10   1     10    6     6m32s
+--- 08:19:08
+scaletestapp   Deployment/scaletestapp   8310m/10   1     10    6     6m47s
+--- 08:19:23
+scaletestapp   Deployment/scaletestapp   8307m/10   1     10    6     7m2s
+--- 08:19:38
+scaletestapp   Deployment/scaletestapp   8295m/10   1     10    6     7m17s
+--- 08:19:53
+scaletestapp   Deployment/scaletestapp   8358m/10   1     10    6     7m32s
+--- 08:20:08
+scaletestapp   Deployment/scaletestapp   8277m/10   1     10    6     7m48s
+--- 08:20:24
+scaletestapp   Deployment/scaletestapp   8255m/10   1     10    6     8m3s
+--- 08:20:39
+scaletestapp   Deployment/scaletestapp   8329m/10   1     10    6     8m18s
+--- 08:20:54
+scaletestapp   Deployment/scaletestapp   8377m/10   1     10    6     8m33s
+--- 08:21:09
+scaletestapp   Deployment/scaletestapp   7806m/10   1     10    6     8m48s
+--- 08:21:24
+scaletestapp   Deployment/scaletestapp   5369m/10   1     10    6     9m3s
+--- 08:21:39
+scaletestapp   Deployment/scaletestapp   2680m/10   1     10    6     9m18s
+--- 08:21:54
+scaletestapp   Deployment/scaletestapp   396m/10   1     10    6     9m33s
+--- 08:22:09
+scaletestapp   Deployment/scaletestapp   0/10   1     10    6     9m48s
+--- 08:22:24
+scaletestapp   Deployment/scaletestapp   0/10   1     10    6     10m
+--- 08:22:39
+scaletestapp   Deployment/scaletestapp   0/10   1     10    6     10m
+--- 08:22:54
+scaletestapp   Deployment/scaletestapp   0/10   1     10    6     10m
+--- 08:23:10
+scaletestapp   Deployment/scaletestapp   0/10   1     10    6     10m
+--- 08:23:25
+scaletestapp   Deployment/scaletestapp   0/10   1     10    6     11m
+--- 08:23:40
+scaletestapp   Deployment/scaletestapp   0/10   1     10    6     11m
+NAME                            READY   STATUS    RESTARTS   AGE
+scaletestapp-6754bd6459-4dmv6   1/1     Running   0          9m12s
+scaletestapp-6754bd6459-6zgbv   1/1     Running   0          10m
+scaletestapp-6754bd6459-9xkd7   1/1     Running   0          9m42s
+scaletestapp-6754bd6459-k89zr   1/1     Running   0          9m42s
+scaletestapp-6754bd6459-m7jt6   1/1     Running   0          9m12s
+scaletestapp-6754bd6459-vkrhv   1/1     Running   0          49m
