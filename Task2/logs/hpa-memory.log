@@ -1,0 +1,155 @@
+--- 07:36:01
+scaletestapp   Deployment/scaletestapp   memory: 15%/80%   1     10    1     81s
+--- 07:36:16
+scaletestapp   Deployment/scaletestapp   memory: 15%/80%   1     10    1     97s
+--- 07:36:32
+scaletestapp   Deployment/scaletestapp   memory: 28%/80%   1     10    1     112s
+--- 07:36:47
+scaletestapp   Deployment/scaletestapp   memory: 28%/80%   1     10    1     2m7s
+--- 07:37:02
+scaletestapp   Deployment/scaletestapp   memory: 28%/80%   1     10    1     2m22s
+--- 07:37:17
+scaletestapp   Deployment/scaletestapp   memory: 28%/80%   1     10    1     2m37s
+--- 07:37:32
+scaletestapp   Deployment/scaletestapp   memory: 74%/80%   1     10    1     2m52s
+--- 07:37:47
+scaletestapp   Deployment/scaletestapp   memory: 74%/80%   1     10    1     3m7s
+--- 07:38:02
+scaletestapp   Deployment/scaletestapp   memory: 74%/80%   1     10    1     3m23s
+--- 07:38:18
+scaletestapp   Deployment/scaletestapp   memory: 74%/80%   1     10    1     3m38s
+--- 07:38:33
+scaletestapp   Deployment/scaletestapp   memory: 105%/80%   1     10    1     3m53s
+--- 07:38:48
+scaletestapp   Deployment/scaletestapp   memory: 105%/80%   1     10    2     4m8s
+--- 07:39:03
+scaletestapp   Deployment/scaletestapp   memory: 105%/80%   1     10    2     4m23s
+--- 07:39:18
+scaletestapp   Deployment/scaletestapp   memory: 105%/80%   1     10    2     4m38s
+--- 07:39:33
+scaletestapp   Deployment/scaletestapp   memory: 105%/80%   1     10    2     4m53s
+--- 07:39:48
+scaletestapp   Deployment/scaletestapp   memory: 105%/80%   1     10    3     5m8s
+--- 07:40:03
+scaletestapp   Deployment/scaletestapp   memory: 105%/80%   1     10    3     5m23s
+--- 07:40:18
+scaletestapp   Deployment/scaletestapp   memory: 105%/80%   1     10    3     5m38s
+--- 07:40:33
+scaletestapp   Deployment/scaletestapp   memory: 101%/80%   1     10    3     5m53s
+--- 07:40:48
+scaletestapp   Deployment/scaletestapp   memory: 101%/80%   1     10    4     6m9s
+--- 07:41:04
+scaletestapp   Deployment/scaletestapp   memory: 101%/80%   1     10    4     6m24s
+--- 07:41:19
+scaletestapp   Deployment/scaletestapp   memory: 101%/80%   1     10    4     6m39s
+--- 07:41:34
+scaletestapp   Deployment/scaletestapp   memory: 99%/80%   1     10    4     6m54s
+--- 07:41:49
+scaletestapp   Deployment/scaletestapp   memory: 99%/80%   1     10    5     7m9s
+--- 07:42:04
+scaletestapp   Deployment/scaletestapp   memory: 99%/80%   1     10    5     7m24s
+--- 07:42:19
+scaletestapp   Deployment/scaletestapp   memory: 99%/80%   1     10    5     7m39s
+--- 07:42:34
+scaletestapp   Deployment/scaletestapp   memory: 94%/80%   1     10    5     7m54s
+--- 07:42:49
+scaletestapp   Deployment/scaletestapp   memory: 94%/80%   1     10    6     8m9s
+--- 07:43:04
+scaletestapp   Deployment/scaletestapp   memory: 94%/80%   1     10    6     8m24s
+--- 07:43:19
+scaletestapp   Deployment/scaletestapp   memory: 94%/80%   1     10    6     8m39s
+--- 07:43:34
+scaletestapp   Deployment/scaletestapp   memory: 93%/80%   1     10    6     8m55s
+--- 07:43:50
+scaletestapp   Deployment/scaletestapp   memory: 93%/80%   1     10    7     9m10s
+--- 07:44:05
+scaletestapp   Deployment/scaletestapp   memory: 93%/80%   1     10    7     9m25s
+--- 07:44:20
+scaletestapp   Deployment/scaletestapp   memory: 93%/80%   1     10    7     9m40s
+--- 07:44:35
+scaletestapp   Deployment/scaletestapp   memory: 90%/80%   1     10    7     9m55s
+--- 07:44:50
+scaletestapp   Deployment/scaletestapp   memory: 90%/80%   1     10    8     10m
+--- 07:45:05
+scaletestapp   Deployment/scaletestapp   memory: 90%/80%   1     10    8     10m
+--- 07:45:20
+scaletestapp   Deployment/scaletestapp   memory: 90%/80%   1     10    8     10m
+--- 07:45:35
+scaletestapp   Deployment/scaletestapp   memory: 88%/80%   1     10    8     10m
+--- 07:45:50
+scaletestapp   Deployment/scaletestapp   memory: 88%/80%   1     10    8     11m
+--- 07:46:06
+scaletestapp   Deployment/scaletestapp   memory: 88%/80%   1     10    8     11m
+--- 07:46:21
+scaletestapp   Deployment/scaletestapp   memory: 88%/80%   1     10    8     11m
+--- 07:46:36
+scaletestapp   Deployment/scaletestapp   memory: 92%/80%   1     10    8     11m
+--- 07:46:51
+scaletestapp   Deployment/scaletestapp   memory: 92%/80%   1     10    10    12m
+--- 07:47:06
+scaletestapp   Deployment/scaletestapp   memory: 92%/80%   1     10    10    12m
+--- 07:47:21
+scaletestapp   Deployment/scaletestapp   memory: 92%/80%   1     10    10    12m
+--- 07:47:36
+scaletestapp   Deployment/scaletestapp   memory: 85%/80%   1     10    10    12m
+--- 07:47:51
+scaletestapp   Deployment/scaletestapp   memory: 85%/80%   1     10    10    13m
+--- 07:48:06
+scaletestapp   Deployment/scaletestapp   memory: 85%/80%   1     10    10    13m
+--- 07:48:22
+scaletestapp   Deployment/scaletestapp   memory: 85%/80%   1     10    10    13m
+--- 07:48:37
+scaletestapp   Deployment/scaletestapp   memory: 89%/80%   1     10    10    13m
+--- 07:48:52
+scaletestapp   Deployment/scaletestapp   memory: 89%/80%   1     10    10    14m
+--- 07:49:07
+scaletestapp   Deployment/scaletestapp   memory: 89%/80%   1     10    10    14m
+--- 07:49:22
+scaletestapp   Deployment/scaletestapp   memory: 89%/80%   1     10    10    14m
+--- 07:49:37
+scaletestapp   Deployment/scaletestapp   memory: 89%/80%   1     10    10    14m
+--- 07:49:52
+scaletestapp   Deployment/scaletestapp   memory: 89%/80%   1     10    10    15m
+--- 07:50:07
+scaletestapp   Deployment/scaletestapp   memory: 89%/80%   1     10    10    15m
+--- 07:50:22
+scaletestapp   Deployment/scaletestapp   memory: 89%/80%   1     10    10    15m
+--- 07:50:38
+scaletestapp   Deployment/scaletestapp   memory: 90%/80%   1     10    10    15m
+--- 07:50:53
+scaletestapp   Deployment/scaletestapp   memory: 90%/80%   1     10    10    16m
+--- 07:51:08
+scaletestapp   Deployment/scaletestapp   memory: 90%/80%   1     10    10    16m
+--- 07:51:23
+scaletestapp   Deployment/scaletestapp   memory: 90%/80%   1     10    10    16m
+--- 07:51:38
+scaletestapp   Deployment/scaletestapp   memory: 90%/80%   1     10    10    16m
+--- 07:51:53
+scaletestapp   Deployment/scaletestapp   memory: 90%/80%   1     10    10    17m
+--- 07:52:08
+scaletestapp   Deployment/scaletestapp   memory: 90%/80%   1     10    10    17m
+--- 07:52:23
+scaletestapp   Deployment/scaletestapp   memory: 90%/80%   1     10    10    17m
+--- 07:52:38
+scaletestapp   Deployment/scaletestapp   memory: 82%/80%   1     10    10    17m
+--- 07:52:53
+scaletestapp   Deployment/scaletestapp   memory: 82%/80%   1     10    10    18m
+--- 07:53:09
+scaletestapp   Deployment/scaletestapp   memory: 82%/80%   1     10    10    18m
+--- 07:53:24
+scaletestapp   Deployment/scaletestapp   memory: 82%/80%   1     10    10    18m
+--- 07:53:39
+scaletestapp   Deployment/scaletestapp   memory: 82%/80%   1     10    10    18m
+--- 07:53:54
+scaletestapp   Deployment/scaletestapp   memory: 82%/80%   1     10    10    19m
+NAME                            READY   STATUS    RESTARTS   AGE
+scaletestapp-6754bd6459-87fnp   1/1     Running   0          7m43s
+scaletestapp-6754bd6459-8cg9k   1/1     Running   0          15m
+scaletestapp-6754bd6459-f7r82   1/1     Running   0          12m
+scaletestapp-6754bd6459-j8jgk   1/1     Running   0          13m
+scaletestapp-6754bd6459-jpw6w   1/1     Running   0          10m
+scaletestapp-6754bd6459-jvnmv   1/1     Running   0          9m43s
+scaletestapp-6754bd6459-vkrhv   1/1     Running   0          20m
+scaletestapp-6754bd6459-xj24w   1/1     Running   0          11m
+scaletestapp-6754bd6459-z2cxr   1/1     Running   0          14m
+scaletestapp-6754bd6459-zfz9n   1/1     Running   0          7m43s
